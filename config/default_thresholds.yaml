@@ -1,0 +1,21 @@
+# 默认警报阈值配置
+# Z-Score 阈值，超过此值触发对应级别警报
+
+thresholds:
+  attention: 1.5   # Z-Score >= 1.5 触发关注
+  warning: 2.0      # Z-Score >= 2.0 触发警告
+  severe: 3.0       # Z-Score >= 3.0 触发严重
+
+# 按科室覆盖阈值（可选）
+department_overrides:
+  # 呼吸内科阈值更严格
+  respiratory:
+    attention: 1.0
+    warning: 1.5
+    severe: 2.5
+
+  # 儿科阈值更宽松
+  pediatric:
+    attention: 2.0
+    warning: 2.5
+    severe: 3.5

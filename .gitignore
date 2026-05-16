@@ -1,0 +1,58 @@
+# Environment
+.env
+.venv/
+.venv
+venv/
+venv
+
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Logs and runtime
+logs/
+data/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Score (round metadata, not project)
+score.json
+
+# Database (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.tgz
+*.test
+*.out
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

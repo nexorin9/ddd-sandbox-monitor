@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+ddd-sandbox-monitor
+ddd-cli
+
+# Test artifacts
+*.test
+*_test.exe
+
+# Vendor (if using go modules with vendor)
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+coverage/
+*.cover
+
+# Dependencies (will be installed in container)
+node_modules/

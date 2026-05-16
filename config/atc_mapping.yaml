@@ -1,0 +1,73 @@
+# ATC Code to DDD Mapping Configuration
+# WHO ATC/DDD standard mapping for antimicrobial agents
+
+mappings:
+  - atc_code: "J01DH01"
+    drug_code: "IMP"
+    drug_name: "亚胺培南"
+    ddd_value: 2.0
+    ddd_unit: "g"
+    description: "Imipenem"
+
+  - atc_code: "J01DH02"
+    drug_code: "MEM"
+    drug_name: "美罗培南"
+    ddd_value: 2.0
+    ddd_unit: "g"
+    description: "Meropenem"
+
+  - atc_code: "J01DH03"
+    drug_code: "ERT"
+    drug_name: "厄他培南"
+    ddd_value: 1.0
+    ddd_unit: "g"
+    description: "Ertapenem"
+
+  - atc_code: "J01DD01"
+    drug_code: "CAX"
+    drug_name: "头孢曲松"
+    ddd_value: 2.0
+    ddd_unit: "g"
+    description: "Ceftriaxone"
+
+  - atc_code: "J01MA02"
+    drug_code: "CIP"
+    drug_name: "环丙沙星"
+    ddd_value: 1.0
+    ddd_unit: "g"
+    description: "Ciprofloxacin"
+
+  - atc_code: "J01MA06"
+    drug_code: "LVX"
+    drug_name: "左氧氟沙星"
+    ddd_value: 0.5
+    ddd_unit: "g"
+    description: "Levofloxacin"
+
+  - atc_code: "J01XA01"
+    drug_code: "VAN"
+    drug_name: "万古霉素"
+    ddd_value: 2.0
+    ddd_unit: "g"
+    description: "Vancomycin"
+
+  - atc_code: "J01XX08"
+    drug_code: "LNZ"
+    drug_name: "利奈唑胺"
+    ddd_value: 1.2
+    ddd_unit: "g"
+    description: "Linezolid"
+
+  - atc_code: "J01GB03"
+    drug_code: "GEN"
+    drug_name: "庆大霉素"
+    ddd_value: 0.24
+    ddd_unit: "g"
+    description: "Gentamicin"
+
+  - atc_code: "J01GB06"
+    drug_code: "AMK"
+    drug_name: "阿米卡星"
+    ddd_value: 1.0
+    ddd_unit: "g"
+    description: "Amikacin"

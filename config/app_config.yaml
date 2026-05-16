@@ -1,0 +1,41 @@
+# Application Global Configuration
+
+app:
+  name: "DDD-Sandbox-Monitor"
+  version: "1.0.0"
+  environment: "development"  # development, production, test
+
+database:
+  type: "sqlite"  # sqlite or postgres
+  path: "data/ddd_monitor.db"
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  context_timeout: 30
+
+logging:
+  level: "INFO"
+  format: "text"
+  output: "stdout"  # stdout or file
+  file_path: "logs/app.log"
+
+ddd:
+  default_threshold: 80
+  update_interval: 86400  # seconds (24 hours)
+  aggregation_granularity: "day"  # day, week, month
+
+alert:
+  enable_notifications: true
+  notification_channels: ["log", "api"]
+  max_alerts_per_dept: 100
+
+simulation:
+  max_drugs_per_simulation: 10
+  max_concurrent_simulations: 5
+  default_reduction_step: 5  # percent
+
+report:
+  template_path: "templates/training_report.md"
+  output_formats: ["markdown", "pdf"]
+  include_recommendations: true

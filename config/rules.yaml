@@ -1,0 +1,82 @@
+# Cause Inference Rule Knowledge Base Configuration
+# Defines rules for DDD anomaly cause analysis
+
+rules:
+  - cause_type: "手术感染"
+    keywords: ["手术", "切口", "术后", "外科", "感染"]
+    base_weight: 0.85
+    conditions:
+      - type: "department_match"
+        patterns: ["普外科", "骨科", "泌尿外科", "神经外科"]
+      - type: "time_pattern"
+        pattern: "术后3-7天"
+    department_restrictions: ["呼吸内科", "ICU"]
+
+  - cause_type: "数据误填"
+    keywords: ["录入错误", "填错", "笔误", "输入错误"]
+    base_weight: 0.75
+    conditions:
+      - type: "department_match"
+        patterns: ["*"]
+
+  - cause_type: "新药启用"
+    keywords: ["新药", "新进", "新品种", "初次使用"]
+    base_weight: 0.70
+    conditions:
+      - type: "department_match"
+        patterns: ["*"]
+
+  - cause_type: "医生变更"
+    keywords: ["换医生", "新医生", "轮转", "交接"]
+    base_weight: 0.65
+    conditions:
+      - type: "time_pattern"
+        pattern: "近7天"
+
+  - cause_type: "季节性因素"
+    keywords: ["冬季", "流感", "季节", "寒冷"]
+    base_weight: 0.60
+    conditions:
+      - type: "time_pattern"
+        pattern: "11月-2月"
+
+  - cause_type: "疫情爆发"
+    keywords: ["疫情", "爆发", "传染", "聚集"]
+    base_weight: 0.80
+    department_restrictions: ["呼吸内科", "感染科"]
+
+  - cause_type: "院感报卡"
+    keywords: ["院感", "院内感染", "感染报告"]
+    base_weight: 0.75
+    conditions:
+      - type: "department_match"
+        patterns: ["ICU", "呼吸内科", "感染科"]
+
+  - cause_type: "耐药菌"
+    keywords: ["耐药", "耐甲氧", "MRSA", "CRE"]
+    base_weight: 0.70
+    department_restrictions: ["ICU", "呼吸内科"]
+
+  - cause_type: "抗生素升级"
+    keywords: ["升级", "高档", "强效", "碳青霉烯"]
+    base_weight: 0.65
+    department_restrictions: ["*"]
+
+  - cause_type: "预防用药"
+    keywords: ["预防", "预防性", "术前"]
+    base_weight: 0.55
+    conditions:
+      - type: "time_pattern"
+        pattern: "术前1天"
+
+  - cause_type: "地区流行"
+    keywords: ["地区", "区域", "社区", "散发"]
+    base_weight: 0.60
+    department_restrictions: ["呼吸内科"]
+
+  - cause_type: "标本送检"
+    keywords: ["送检", "培养", "药敏", "结果回报"]
+    base_weight: 0.50
+    conditions:
+      - type: "time_pattern"
+        pattern: "结果回报后"
